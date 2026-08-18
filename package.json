@@ -1,0 +1,20 @@
+{
+  "name": "usta-top-bot",
+  "version": "1.0.0",
+  "description": "Usta Top uchun Telegram bot - foydalanuvchi hisobini ulash va bildirishnomalar",
+  "main": "index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^17.4.2",
+    "mongoose": "^9.7.3",
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}

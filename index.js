@@ -7,9 +7,24 @@ import Product from "./models/productsSchame.js";
 import Category from "./models/categorySchame.js";
 import Region from "./models/regionSchame.js";
 import Payment from "./models/paymentSchame.js";
+import http from "http";
 
 config();
 
+const PORT = process.env.PORT || 3000;
+
+
+const server = http.createServer((req, res) => {
+    res.writeHead(200, {
+        "Content-Type": "text/plain; charset=utf-8"
+    });
+
+    res.end("Usta Top bot ishlayapti!");
+});
+
+server.listen(PORT, "0.0.0.0", () => {
+    console.log(`HTTP server ${PORT}-portda ishga tushdi`);
+});
 mongoose
     .connect(process.env.MONGODB_URL)
     .then(() => console.log("Bot: MongoDB ulandi"))
